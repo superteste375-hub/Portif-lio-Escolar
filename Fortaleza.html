@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Fortaleza, Ceará</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        nav {
+            background-color: #004d66;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: #94d2bd;
+        }
+        header {
+            background: linear-gradient(rgba(0, 77, 102, 0.75), rgba(0, 128, 128, 0.75)), 
+                        url('https://images.unsplash.com/photo-1590497008432-598f04441de8?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 85px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-bottom: 1px solid #dce4e3;
+            scroll-margin-top: 50px;
+        }
+        h2 {
+            color: #005f73;
+            margin-bottom: 20px;
+            border-left: 5px solid #0a9396;
+            padding-left: 12px;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card, .box {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+        .card-content, .box {
+            padding: 20px;
+        }
+        .card-content h3 {
+            color: #005f73;
+            margin-bottom: 8px;
+        }
+        .contato-lista {
+            list-style: none;
+            margin-top: 10px;
+        }
+        .contato-lista li {
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        .contato-lista a {
+            color: #0a9396;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #004d66;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#cultura">Cultura</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <header id="inicio">
+        <h1>Fortaleza - Terra da Luz</h1>
+        <p>Belezas naturais, cultura vibrante e o calor humano da capital cearense.</p>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre a Cidade</h2>
+        <p>
+            Localizada no litoral do Nordeste brasileiro, Fortaleza é a capital do Ceará e um dos destinos mais procurados do país. Conhecida como a "Terra da Luz" por ter sido a primeira província a abolir a escravidão em 1884, a cidade encanta com seu sol constante e brisa marítima agradável.
+        </p>
+        <p>
+            Com infraestrutura moderna aliada a tradições históricas, Fortaleza oferece desde passeios tranquilos à beira-mar até uma vida noturna agitada, marcada pela hospitalidade e bom humor característicos do povo cearense.
+        </p>
+    </section>
+
+    <section id="turismo">
+        <h2>Pontos Turísticos</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590497008432-598f04441de8?auto=format&fit=crop&w=600&q=80" alt="Beira-Mar">
+                <div class="card-content">
+                    <h3>Avenida Beira-Mar</h3>
+                    <p>O coração turístico da cidade. Perfeita para caminhadas ao pôr do sol, passeios de jangada e compras na tradicional feirinha de artesanato.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Praia do Futuro">
+                <div class="card-content">
+                    <h3>Praia do Futuro</h3>
+                    <p>Famosa pelas megabarracas com excelente estrutura, música ao vivo e o tradicional caranguejo servido especialmente às quintas-feiras.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" alt="Dragão do Mar">
+                <div class="card-content">
+                    <h3>Centro Dragão do Mar</h3>
+                    <p>Um dos maiores polos culturais do Brasil, reunindo museus, teatros, planetário, cinemas e bares em uma arquitetura moderna e vibrante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cultura">
+        <h2>Cultura e Gastronomia</h2>
+        <div class="box">
+            <p>
+                A gastronomia fortalezense é um espetáculo à parte. Pratos típicos como o <strong>baião de dois</strong>, a <strong>carne de sol com macaxeira</strong>, a peixada cearense e a tapioca quentinha fazem parte do dia a dia local.
+            </p>
+            <p style="margin-bottom: 0;">
+                Além da culinária, a cidade respira arte: do artesanato em renda de bilro no Mercado Central aos espetáculos de humor e música nordestina que animam as noites da capital.
+            </p>
+        </div>
+    </section>
+
+    <section id="contato" style="border-bottom: none;">
+        <h2>Contatos e Informações Turísticas</h2>
+        <div class="box">
+            <p>Quer saber mais sobre roteiros, eventos e serviços turísticos em Fortaleza? Entre em contato pelos canais oficiais ou fale com o autor do portfólio:</p>
+            <ul class="contato-lista">
+                <li><strong>Secretaria de Turismo (SETFOR):</strong> <a href="tel:+558531051414">(85) 3105-1414</a></li>
+                <li><strong>Portal Oficial do Turismo:</strong> <a href="https://visitfortaleza.com" target="_blank">visitfortaleza.com</a></li>
+                <li><strong>E-mail de Contato:</strong> <a href="mailto:contato@portfoliofortaleza.com.br">contato@portfoliofortaleza.com.br</a></li>
+                <li><strong>Instagram:</strong> <a href="#">@visitefortaleza</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p style="text-align: center; margin: 0;">Portfólio Turístico - Fortaleza, CE &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
